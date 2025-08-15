@@ -1,0 +1,104 @@
+.cont {
+  box-sizing: border-box;  
+    display: flex;
+    background-color: #f5f5f5;
+    flex-wrap: wrap;
+    height: 80vh;
+    position: relative;
+
+}
+
+
+section header {
+font-weight: 700;
+font-size: 30px;
+margin: 70px 10px;
+
+}
+.part{
+    display: flex;
+    gap:15px
+}
+.verified{
+    display: flex;
+    gap: 10px;
+}
+
+section{
+    margin: 20px 50px 20px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+position: relative;
+}
+
+
+aside {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+    position: absolute;
+    left: 60%;
+gap: 10px;
+ top: 15%;
+
+}
+
+ aside .team img {
+    justify-content: flex-start;
+    margin-top: 5%;
+
+}
+
+
+
+.team img {
+        width: 50px;
+        height: 60px;
+        
+}
+
+aside p {
+margin-top: 10px;
+font-size: 20px;
+font-family:sans-serif ;
+font-weight: large;
+width: 500px;
+}
+
+.designer {
+font-size: small;
+font-size:medium;
+font-family:sans-serif ;
+}
+
+.foot > p {
+font-weight: 700;
+font-size: 30px;
+margin: 30px 30px;
+
+}
+
+.foot span{
+display: flex;
+position: absolute;
+top: 40%;
+left:90%;
+gap:10px;
+
+
+}
+
+.foot{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.brands {
+display: flex;
+justify-content: space-around;
+gap : 15px 30px;
+margin: 30px 30px;
+}
+

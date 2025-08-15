@@ -1,0 +1,110 @@
+body{
+    background-color: #f5f5f5;
+}
+.cont {
+display: flex;
+flex-wrap: wrap;
+box-sizing: border-box;
+font-size: large;
+}
+
+.All-Cards {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-around;
+gap: 25px 15px;
+margin: auto auto;
+
+}
+/* .card {
+    border-radius: 1rem 1rem 1rem 1rem !important;
+} */
+
+.cont > p {
+    margin-top: 30px;
+margin-left: 50px;
+font-weight: 700;
+font-family: sans-serif;
+font-size: 30px;
+}
+
+.card a {
+    color: #4129de;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+}
+
+.car-parts{
+display: flex;
+gap: 30%;
+flex-direction: row;
+
+
+}
+.car-text {
+display: flex;
+flex-direction: row;
+gap: 15%;
+
+}
+.car-parts img {
+width: 10%;
+padding:5px;
+position: relative;
+
+}
+
+.info {
+display: flex;
+justify-content: space-around;
+gap: 15%;
+}
+
+.info i{
+    display: flex;
+    align-items: center;
+    padding-left: 4px;
+
+}
+
+.greatP{
+position: absolute;
+z-index: 20;
+background-color:rgb(61, 146, 58);
+color: aliceblue;
+border-radius: 20px;
+border:0;
+width: 100px;
+padding: 6px 5px;
+margin: 10px 10px;
+font-size: medium;
+}
+.greatPB{
+
+   position: absolute;
+z-index: 20;
+background-color:rgb(64, 95, 242);
+color: aliceblue;
+border-radius: 20px;
+border:0;
+width: 100px;
+padding: 6px 5px;
+margin: 10px 10px; 
+font-size: medium;
+}
+
+.pp{
+background-color: aliceblue;
+position: absolute;
+z-index: 12;
+left: 80%;
+height: 30px;
+text-align: center;
+border-radius: 50%;
+margin-top: 10px;
+padding: 5px 5px;
+width: 30px;
+font-size:small;
+}

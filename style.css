@@ -1,0 +1,169 @@
+    body {
+        font-family: "Inter", sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+
+    .cont {
+        background-image: url("car.png");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items:flex-start;
+        color: white;
+        box-sizing: border-box;
+    }
+    
+    .cont::before {
+        content: "";
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.2);
+        z-index: 0;
+        box-sizing: border-box; 
+    }
+
+
+ 
+    .head {
+        position: relative;
+        text-align: center;
+        z-index: 1;
+        margin-bottom: 20px;
+        margin-left: 20%;
+    }
+
+    .head p {
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+    .head h2 {
+        font-size: 3.5rem;
+        font-weight: 600;
+    }
+
+
+    .first-nav {
+        position: relative;
+        z-index: 1;
+        margin-bottom: 20px;
+           margin-left: 20%;
+    }
+
+    .first-nav .nav-link {
+        color: white;
+        font-weight: 500;
+        
+    }
+
+    .first-nav .nav-link.active {
+        border-bottom: 2px solid white;
+        
+    }
+
+    /* البوكس الأبيض للبحث */
+    .second-nav {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        width: 850px;
+        flex-direction: row;
+        justify-content: space-around;
+        background: white;
+        padding: 15px 15px;
+        border-radius: 20px;
+        left: 20%;
+  
+    }
+
+    .second-nav .nav-link {
+        color: #333 !important;
+        font-weight: 500;
+        margin-top: 10px;
+            display: flex;
+        align-items: center;
+        height: 60%;
+
+    }
+
+    /* الزرار الأزرق */
+    .second-nav button {
+        background-color: #405FF2;
+        color: white;
+        border: none;
+        padding: 10px 25px;
+        border-radius: 18px;
+        font-size: 1rem;
+        font-weight: 500;
+        width:250px;
+        height: 50px;
+    }
+
+    /* أيقونات الفئات */
+        .categories {
+             position: absolute;
+             bottom: 20px; /* تبقى ثابتة تحت */
+            left: 10%;
+            width: 75%;
+            grid-area: 5px;
+             z-index: 1;
+        display: flex;
+        justify-content:space-around;
+        font-size: 0.9rem;
+}
+    
+
+    .categories div {
+        color:rgb(251, 249, 249);
+        cursor: pointer;
+           
+    }
+
+
+  .second-nav  span {
+      color: black;
+    display: flex;
+    align-items: center;
+height: 100%;
+} 
+
+
+@media (max-width: 992px) {
+    .second-nav {
+        flex-direction: column; 
+        align-items: stretch;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .head h2 {
+        font-size: 2rem;
+    }
+
+    .second-nav button {
+        margin-top: 5%;
+        width: 40%; 
+    }
+
+    .categories div {
+        flex: 1 calc(50%-30px); 
+    }
+}
+
+
+@media (max-width: 480px) {
+    .categories div {
+        flex: 1 1 100%; 
+    }
+}
